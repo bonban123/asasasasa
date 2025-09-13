@@ -13,7 +13,7 @@ let bloqueo = false;
 let intentos = 0;
 let paresEncontrados = 0;
 
-// Temporizador
+// Temporizadorf
 let tiempo = 0;
 let temporizador = null;
 let juegoIniciado = false;
