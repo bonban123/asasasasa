@@ -19,7 +19,7 @@ let temporizador = null;
 let juegoIniciado = false;
 let limiteTiempo = 60; // ⏳límite de segundos
 document.getElementById("limite").textContent = limiteTiempo;
-// Referencias al DOM
+// Referencias al DOMi
 const tablero = document.getElementById("tablero");
 const intentosHTML = document.getElementById("intentos");
 const tiempoHTML = document.getElementById("tiempo");
